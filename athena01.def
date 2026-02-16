@@ -1,0 +1,40 @@
+;------------------------------
+;    Asamiya Athena by Chloe
+;	   KOF2001
+;-----------------------------
+;     December 13th 2003
+;-----------------------------
+
+;my site    : cutemugen.free.fr
+;contact me : valentine_faye@hotmail.com
+
+; Player Information
+[Info]
+name    = "Asamiya Athena"
+displayname = "Athena"
+versiondate = 10,12,2003
+mugenversion = 04,14,2001
+author = "Chloe"
+Pal.Defaults = 1,2,3,4,5
+
+; Files for the Player
+[Files]
+cmd      = athena.cmd
+cns      = athena.cns
+st       = athena.cns
+st2      = athena-n.cns
+st3      = athena-s.cns
+st4      = athena-h.cns  
+stcommon = common1.cns
+sprite   = athena01.sff
+anim     = athena.air
+sound    = athena.snd
+pal1     = athena01.act
+pal2     = athena02.act
+pal3     = athena03.act
+pal4     = athena04.act
+pal5     = athena05.act
+
+; Files for the intro and the end
+;intro.storyboard =
+;ending.storyboard =
